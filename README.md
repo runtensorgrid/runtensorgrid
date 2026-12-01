@@ -18,6 +18,8 @@
 
 TensorGrid is a public API for two things: what GPUs cost right now across clouds, and AI outputs (images, video, speech, text) priced per output. No account is needed for x402: you ask for a price, your own wallet pays in USDG, and the output comes back with a receipt. Prepaid credits and API keys are there if you want them.
 
+**$TGRD** contract (Robinhood Chain): [`0x9aa68a205954083361669187e79809b459658c14`](https://robinhoodchain.blockscout.com/token/0x9aa68a205954083361669187e79809b459658c14)
+
 ## What you can do
 
 | | |
