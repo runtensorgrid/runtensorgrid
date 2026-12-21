@@ -5,6 +5,15 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://api.tensorgrid.run/api/v1/status">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.tensorgrid.run/api/v1/badges/telemetry.svg?theme=dark">
+      <img alt="TensorGrid live status" src="https://api.tensorgrid.run/api/v1/badges/telemetry.svg?theme=light">
+    </picture>
+  </a>
+</p>
+
 <h3 align="center">Multi-cloud GPU price comparison and rental, pay-per-output AI and QPU jobs, paid in USDG on Robinhood Chain.</h3>
 
 <p align="center">
@@ -19,8 +28,6 @@
 ---
 
 TensorGrid brings GPU compute, AI outputs and quantum jobs together behind one API, one web app and one hosted MCP server. Compare GPU prices across clouds, rent a GPU, CPU machine or prepaid GPU hours, or pay for an AI output (images, video, speech, text, 3D) or a QPU job priced per output. Payments run in USDG, the dollar stablecoin, on Robinhood Chain (chain 4663). Over the [x402](https://x402.org) HTTP payment protocol, your own wallet pays directly: you ask for a price, your wallet signs the payment, and the result comes back with a receipt. Prepaid credits and API keys are also available after a one-time wallet sign-in. Every path runs the same spend cap and 2-of-3 policy checks, and every paid job gets a receipt.
-
-The current release is **v0.23.2**, with **55 MCP tools**, **27 models** and **171 API operations**.
 
 ## Contracts on Robinhood Chain
 
@@ -38,11 +45,11 @@ The current release is **v0.23.2**, with **55 MCP tools**, **27 models** and **1
 | **CPU machines** | Rent CPU machines, billed per second, in the [web app](https://app.tensorgrid.run/gpus/cpu) |
 | **Book ahead** | Book a GPU or CPU machine for a later start in the [web app](https://app.tensorgrid.run/gpus/book) |
 | **Hourbox** | Prepaid GPU time as the HBOX token on Robinhood Chain, bought with credits or x402 and redeemed for a GPU or credits |
-| **Pay-per-output AI** | Images, video, speech, text and 3D from 27 models, each with an exact USDG price shown before you pay |
+| **Pay-per-output AI** | Images, video, speech, text and 3D from our model catalog, each with an exact USDG price shown before you pay |
 | **QPU jobs** | Quantum jobs on IBM Quantum hardware through QGrid, with a quote before you pay and the device named on the receipt |
 | **Check before you pay** | Spend cap and 2-of-3 policy checks run before any payment is asked for |
 | **Verify receipts** | Every paid job's receipt hash is anchored on Robinhood Chain, with an explorer link in the receipt |
-| **Use it from an agent** | A hosted MCP server with 55 tools for Cursor, Claude, VS Code and any MCP client |
+| **Use it from an agent** | A hosted MCP server for Cursor, Claude, VS Code and any MCP client |
 
 ## Ways to pay
 
@@ -58,7 +65,7 @@ The current release is **v0.23.2**, with **55 MCP tools**, **27 models** and **1
 
 The open-source repository [runtensorgrid/tensorgrid](https://github.com/runtensorgrid/tensorgrid) has the MCP server, examples in TypeScript, curl and Python, docs and the OpenAPI spec.
 
-npm packages, all at v0.23.2:
+npm packages:
 
 - [`tensorgrid`](https://www.npmjs.com/package/tensorgrid)
 - [`tensorgrid-mcp`](https://www.npmjs.com/package/tensorgrid-mcp)
