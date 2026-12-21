@@ -34,7 +34,6 @@ TensorGrid brings GPU compute, AI outputs and quantum jobs together behind one A
 | | |
 |---|---|
 | **$TGRD** token | [`0x9aa68a205954083361669187e79809b459658c14`](https://robinhoodchain.blockscout.com/token/0x9aa68a205954083361669187e79809b459658c14) |
-| **Hourbox (HBOX)** prepaid GPU time | [`0x05bbb815c11eef631aa27bd11ecebffa36f363cf`](https://robinhoodchain.blockscout.com/address/0x05bbb815c11eef631aa27bd11ecebffa36f363cf) |
 
 ## What you can do
 
