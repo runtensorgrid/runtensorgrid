@@ -47,6 +47,7 @@ TensorGrid brings GPU compute, AI outputs and quantum jobs together behind one A
 | **Pay-per-output AI** | Images, video, speech, text and 3D from our model catalog, each with an exact USDG price shown before you pay |
 | **QPU jobs** | Quantum jobs on IBM Quantum hardware through QGrid, with a quote before you pay and the device named on the receipt |
 | **Check before you pay** | Spend cap and 2-of-3 policy checks run before any payment is asked for |
+| **Wallet Spend Guard** | Optional per-wallet 1h and 24h USDG limits, per-run cap, concurrency limit, category allowlist and instant pause in the [web app](https://app.tensorgrid.run) |
 | **Verify receipts** | Every paid job's receipt hash is anchored on Robinhood Chain, with an explorer link in the receipt |
 | **Use it from an agent** | A hosted MCP server for Cursor, Claude, VS Code and any MCP client |
 
