@@ -49,7 +49,7 @@ TensorGrid brings GPU compute, AI outputs and quantum jobs together behind one A
 | **Check before you pay** | Spend cap and 2-of-3 policy checks run before any payment is asked for |
 | **Wallet Spend Guard** | Optional per-wallet 1h and 24h USDG limits, per-run cap, concurrency limit, category allowlist and instant pause in the [web app](https://app.tensorgrid.run) |
 | **Verify receipts** | Every paid job's receipt hash is anchored on Robinhood Chain, with an explorer link in the receipt |
-| **Use it from an agent** | A hosted MCP server for Cursor, Claude, VS Code and any MCP client |
+| **Use it from an agent** | A hosted MCP server (60 tools) for Cursor, Claude, VS Code and any MCP client |
 
 ## Ways to pay
 
@@ -62,6 +62,8 @@ TensorGrid brings GPU compute, AI outputs and quantum jobs together behind one A
 | **FLOPX Strike integration** | A standing GPU order paid from credits, filled at the live lowest offer at or under your max |
 
 ## For developers
+
+Current release: v0.23.4 (26 Dec 2026).
 
 The open-source repository [runtensorgrid/tensorgrid](https://github.com/runtensorgrid/tensorgrid) has the MCP server, examples in TypeScript, curl and Python, docs and the OpenAPI spec.
 
